@@ -75,35 +75,10 @@
   .infobox { float: none; width: 100%; margin: 0 0 1rem; }
 }
 
-/* Recipe tables drawn as a crafting grid: grey panel, sunken slots. */
-.craft { margin: 0.6rem 0 0.4rem; }
-.craft .md-typeset__scrollwrap,
-.craft .md-typeset__table { display: inline-block; margin: 0; padding: 0; }
-.craft table:not([class]) {
-  display: table;
-  margin: 0;
-  padding: 6px;
-  border: 2px solid;
-  border-color: #fff #555 #555 #fff;
-  border-radius: 0;
-  border-collapse: separate;
-  border-spacing: 4px;
-  background: #c6c6c6;
-  font-size: 0.62rem;
-}
-.craft thead { display: none; }
-.craft tr { background: transparent !important; }
-.craft td {
-  width: 5.4rem;
-  height: 3.4rem;
-  padding: 0.25rem !important;
-  text-align: center;
-  vertical-align: middle !important;
-  line-height: 1.25;
-  font-weight: 600;
-  color: #fff;
-  text-shadow: 1px 1px 0 #3f3f3f;
-  background: #8b8b8b;
-  border: 2px solid !important;
-  border-color: #373737 #fff #fff #373737 !important;
+/* Recipe pictures from tools/recipe_render: shown at natural size, pixels kept sharp. */
+.md-typeset img.recipe {
+  display: block;
+  max-width: 100%;
+  margin: 0.6rem 0;
+  image-rendering: pixelated;
 }
